@@ -140,6 +140,8 @@ h2 { margin: 0 0 1rem; font: 700 clamp(1.7rem, 3.4vw, 2.5rem)/1.1 var(--display)
 .ev.misc, .ev.brk { display: flex; gap: .5rem; align-items: baseline; padding-top: 0; padding-bottom: 0; white-space: nowrap; }
 .ev.misc time, .ev.brk time { display: inline; }
 .ev.misc, .ev.brk { line-height: 16px; }
+/* a 10-minute slot is one line high: lift the text so descenders clear the block below */
+.ev.short { line-height: 11px; }
 
 /* people */
 .people { list-style: none; margin: 0 0 1rem; padding: 0; columns: 2 20rem; column-gap: 3rem; }
