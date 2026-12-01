@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=20261125c">
+<link rel="stylesheet" href="style.css?v=20261201c">
 </head>
 <body>
 
@@ -171,8 +171,26 @@
 </main>
 
 <footer>
-  <p>Hosted by RIKEN iTHEMS. Supported by RIKEN Quantum and JST CREST Grant No. JPMJCR24I3 &ldquo;Development of New Computational Principles through the Interdisciplinary Integration of High-Energy Physics and Quantum Computing&rdquo; (PI: Yoshimasa Hidaka).</p>
-  <p class="logos"><img src="riken-quantum-logo.png" alt="RIKEN Quantum" width="1000" height="341"></p>
+  <div class="credits">
+    <div class="credit">
+      <p class="label">Hosted by</p>
+      <p class="logos"><img class="logo-ithems" src="ithems-logo.svg" alt="RIKEN iTHEMS" width="200" height="50"></p>
+      <ul>
+        <li>RIKEN iTHEMS</li>
+      </ul>
+    </div>
+    <div class="credit">
+      <p class="label">Supported by</p>
+      <p class="logos">
+        <img class="logo-rq" src="riken-quantum-logo.png" alt="RIKEN Quantum" width="1000" height="341">
+        <img class="logo-crest" src="crest-logo.svg" alt="JST CREST" width="157" height="14">
+      </p>
+      <ul>
+        <li>RIKEN Quantum</li>
+        <li>JST CREST Grant No. JPMJCR24I3 &ldquo;Development of New Computational Principles through the Interdisciplinary Integration of High-Energy Physics and Quantum Computing&rdquo; (PI: Yoshimasa Hidaka)</li>
+      </ul>
+    </div>
+  </div>
 </footer>
 
 <script src="lattice.js"></script>
